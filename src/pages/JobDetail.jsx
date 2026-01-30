@@ -597,6 +597,7 @@ function AddTimeModal({ row, onClose }) {
       setErr("");
 
       // NOTE: this endpoint doesn't exist yet — we add it next.
+      console.log("Saving time for job", row.JobNumber);
       await api.post(`/jobs/${encodeURIComponent(row.JobNumber)}/labor`, {
         opSeq,
         operationCode,
