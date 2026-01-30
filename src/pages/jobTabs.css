@@ -1,0 +1,70 @@
+.jd-tabs {
+  display: inline-flex;
+  gap: 6px;
+  background: #f3f4f6;
+  padding: 6px;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+}
+
+.jd-tab {
+  border: none;
+  background: transparent;
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-weight: 800;
+  cursor: pointer;
+  color: #374151;
+}
+
+.jd-tab.active {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  color: #111827;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.grid {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.grid thead {
+  background: #f9fafb;
+}
+
+.grid th,
+.grid td {
+  padding: 10px 12px;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.grid th {
+  font-weight: 800;
+  color: #374151;
+  text-align: left;
+}
+
+.grid td.num,
+.grid th.num {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.grid tbody tr:hover td {
+  background: #f3f4f6;
+}
+
+.grid-foot {
+  margin-top: 10px;
+  display: flex;
+  justify-content: flex-end;
+  gap: 16px;
+  font-weight: 800;
+}
+
+.muted {
+  color: #6b7280;
+  font-size: 13px;
+}
